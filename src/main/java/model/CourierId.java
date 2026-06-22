@@ -1,16 +1,10 @@
 package model;
 
+import lombok.Data;
+
 // Класс Id созданного курьера
+@Data
 public class CourierId {
 
     private int id;
-
-    // Геттеры и сеттеры
-    public int getId() {
-        return id;
-    }
-
-    public void setId(int id) {
-        this.id = id;
-    }
 }
